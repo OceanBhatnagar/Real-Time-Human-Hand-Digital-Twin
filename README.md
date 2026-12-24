@@ -45,6 +45,38 @@ flowchart LR
 
 ---
 
+## Visual Showcase & Results
+
+### 1. 3D Digital Twin — All 8 Verified Gestures (`verifyRobotLearning.m`)
+
+All eight labeled gesture trajectories replayed on the 15-DoF `rigidBodyTree` hand model using the custom vertex-updating renderer (`drawHand.m`):
+
+| 1. Fist | 2. HookGrip | 3. OpenHand | 4. Peace |
+| :---: | :---: | :---: | :---: |
+| ![Fist gesture](docs/images/01_fist.png) | ![HookGrip gesture](docs/images/02_hook_grip.png) | ![OpenHand gesture](docs/images/03_open_hand.png) | ![Peace gesture](docs/images/04_peace.png) |
+
+| 5. Pinch | 6. Point | 7. Rock | 8. Wave |
+| :---: | :---: | :---: | :---: |
+| ![Pinch gesture](docs/images/05_pinch.png) | ![Point gesture](docs/images/06_point.png) | ![Rock gesture](docs/images/07_rock.png) | ![Wave gesture](docs/images/08_wave.png) |
+
+### 2. Standalone Kinematic Hand Model (`Test_HandModel.m`)
+
+<p align="center">
+  <img src="docs/images/hand_model_standalone.png" alt="Standalone 3D kinematic hand model" width="320" />
+</p>
+
+### 3. Live ESP32 Hardware Telemetry & Signal Processing
+
+| ESP32 50 Hz Serial Stream (`MASTERCODE.ino`) | Live MQTT Stream (`esp32_mqtt_live.m`) |
+| :---: | :---: |
+| ![ESP32 50 Hz serial monitor](docs/images/esp32_serial_50hz.png) | ![ESP32 MQTT live plot](docs/images/esp32_mqtt_live_stream.png) |
+
+| Live Processing — Dynamic Motion (`Test_Processing_live.m`) | Live Processing — Steady State (`Test_Processing_live.m`) |
+| :---: | :---: |
+| ![Live processing dynamic test](docs/images/live_processing_dynamic.png) | ![Live processing steady state](docs/images/live_processing_steady.png) |
+
+---
+
 ## Key Features
 
 - **Drift-Free 50 Hz Embedded Acquisition (`firmware/MASTERCODE`)**: ESP32 reads four 12-bit ADC flex channels and an MPU6050 IMU over custom I2C pins (`SDA=25`, `SCL=26`), scheduling transmissions strictly every `20 ms` with lag-compensation logic and automatic Wi-Fi / MQTT reconnection.
@@ -104,7 +136,8 @@ human-hand-digital-twin/
 │           └── sim_demo_*.mat         # 24 pre-generated demos (8 gestures x 3 trials)
 ├── docs/
 │   ├── HARDWARE.md                    # Pinout, wiring, power notes & MQTT packet specification
-│   └── PIPELINE_AND_MODULES.md        # Detailed module API, math & known implementation notes
+│   ├── PIPELINE_AND_MODULES.md        # Detailed module API, math & known implementation notes
+│   └── images/                        # 8 gesture captures, standalone model & live telemetry plots
 ├── .gitignore
 ├── LICENSE
 └── README.md
