@@ -1,0 +1,30 @@
+# Credentials & local secrets
+firmware/MASTERCODE/secrets.h
+
+# MATLAB generated runtime logs & temporary files
+*.asv
+*.m~
+*.mex*
+*.slxc
+*.autosave
+slprj/
+esp32_log.csv
+live_processing_test.csv
+
+# Derived dataset outputs (regenerate with buildLearningDataset.m)
+matlab/DigitalTwin/Robot Learning/sim_normalization_params.mat
+matlab/DigitalTwin/Robot Learning/Simulated_RobotLearningDataset.mat
+
+# Arduino build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
