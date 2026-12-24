@@ -1,120 +1,179 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="870" viewBox="0 0 1540 870">
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#20252B"/></marker></defs>
-<rect width="1540" height="870" fill="white"/>
-<text x="28" y="43" font-family="Georgia, Times New Roman, serif" font-size="32" font-weight="bold" text-anchor="start" fill="#20252B">Real-Time Human Hand Digital Twin</text>
-<text x="28" y="76" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="start" fill="#4D5660">System architecture and data flow</text>
-<text x="1510" y="48" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="end" fill="#20252B">Ocean Bhatnagar</text>
-<rect x="28" y="116" width="210" height="634" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
-<text x="133" y="148" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="bold" text-anchor="middle" fill="#20252B">Glove sensors</text>
-<rect x="44" y="188" width="178" height="66" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
-<text x="133.0" y="216.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Flex 1</text>
-<text x="133.0" y="239.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">GPIO 34</text>
-<rect x="44" y="274" width="178" height="66" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
-<text x="133.0" y="302.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Flex 2</text>
-<text x="133.0" y="325.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">GPIO 35</text>
-<rect x="44" y="360" width="178" height="66" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
-<text x="133.0" y="388.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Flex 3</text>
-<text x="133.0" y="411.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">GPIO 32</text>
-<rect x="44" y="446" width="178" height="66" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
-<text x="133.0" y="474.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Flex 4</text>
-<text x="133.0" y="497.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">GPIO 33</text>
-<rect x="44" y="554" width="178" height="66" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
-<text x="133.0" y="582.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">MPU6050</text>
-<text x="133.0" y="605.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Accel + gyro</text>
-<text x="133" y="710" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#20252B">Analog / I²C</text>
-<rect x="282" y="116" width="410" height="634" fill="none" stroke="#343B43" stroke-width="1.8" stroke-dasharray="7 5"/>
-<text x="487" y="146" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="bold" text-anchor="middle" fill="#20252B">ESP32 firmware</text>
-<rect x="300" y="165" width="178" height="76" fill="#B5E7B8" stroke="#737B83" stroke-width="1.5"/>
-<text x="389.0" y="197.8" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">Sensor</text>
-<text x="389.0" y="222.5" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">acquisition</text>
-<rect x="492" y="165" width="182" height="76" fill="#B5E7B8" stroke="#737B83" stroke-width="1.5"/>
-<text x="583.0" y="197.8" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">CSV packet</text>
-<text x="583.0" y="222.5" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">publisher</text>
-<path d="M478 203 L492 203" fill="none" stroke="#20252B" stroke-width="2.4" marker-end="url(#arrow)"/>
-<rect x="300" y="269" width="374" height="70" fill="#ADC9F4" stroke="#737B83" stroke-width="1.5"/>
-<text x="487.0" y="298.8" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">20 ms sampling schedule</text>
-<text x="487.0" y="323.5" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">Drift compensation</text>
-<rect x="300" y="363" width="178" height="70" fill="#ADC9F4" stroke="#737B83" stroke-width="1.5"/>
-<text x="389.0" y="392.8" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">Wi-Fi</text>
-<text x="389.0" y="417.5" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">reconnect</text>
-<rect x="492" y="363" width="182" height="70" fill="#ADC9F4" stroke="#737B83" stroke-width="1.5"/>
-<text x="583.0" y="392.8" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">PubSubClient</text>
-<text x="583.0" y="417.5" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">MQTT client</text>
-<rect x="300" y="485" width="178" height="70" fill="#F8D0D2" stroke="#737B83" stroke-width="1.5"/>
-<text x="389.0" y="515.2" font-family="Georgia, Times New Roman, serif" font-size="19.3" font-weight="normal" text-anchor="middle" fill="#20252B">ADC</text>
-<text x="389.0" y="537.9" font-family="Georgia, Times New Roman, serif" font-size="19.3" font-weight="normal" text-anchor="middle" fill="#20252B">4 flex channels</text>
-<rect x="492" y="485" width="182" height="70" fill="#F8D0D2" stroke="#737B83" stroke-width="1.5"/>
-<text x="583.0" y="515.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Wire / I²C</text>
-<text x="583.0" y="538.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">MPU6050</text>
-<rect x="300" y="574" width="374" height="54" fill="#F8D0D2" stroke="#737B83" stroke-width="1.5"/>
-<text x="487.0" y="607.8" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Serial diagnostics</text>
-<path d="M300 520 H290 V203 H300" fill="none" stroke="#20252B" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M674 520 H684 V253 H389 V241" fill="none" stroke="#20252B" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M583 241 V255 H684 V398 H674" fill="none" stroke="#20252B" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M487 269 L487 241" fill="none" stroke="#20252B" stroke-width="2.4" marker-end="url(#arrow)"/>
-<path d="M674 405 L692 405" fill="none" stroke="#20252B" stroke-width="2.4" marker-end="url(#arrow)"/>
-<rect x="282" y="671" width="410" height="79" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
-<text x="487.0" y="705.0" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="normal" text-anchor="middle" fill="#20252B">ESP32</text>
-<text x="487.0" y="731.0" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="normal" text-anchor="middle" fill="#20252B">12-bit ADC · I²C · Wi-Fi</text>
-<path d="M238 520 L282 520" fill="none" stroke="#20252B" stroke-width="2.4" marker-end="url(#arrow)"/>
-<rect x="738" y="116" width="176" height="634" fill="none" stroke="#343B43" stroke-width="1.8" stroke-dasharray="7 5"/>
-<text x="826" y="148" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#20252B">Transport</text>
-<rect x="752" y="354" width="148" height="101" fill="#ADC9F4" stroke="#737B83" stroke-width="1.5"/>
-<text x="826.0" y="398.8" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="normal" text-anchor="middle" fill="#20252B">MQTT</text>
-<text x="826.0" y="425.9" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="normal" text-anchor="middle" fill="#20252B">broker</text>
-<text x="826" y="491" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#20252B">EMQX routes</text>
-<text x="826" y="518" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#20252B">in MATLAB</text>
-<text x="826" y="559" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="normal" text-anchor="middle" fill="#20252B">WS 8083</text>
-<text x="826" y="585" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="normal" text-anchor="middle" fill="#20252B">WSS 8084</text>
-<text x="826" y="611" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="normal" text-anchor="middle" fill="#20252B">TCP 1883</text>
-<path d="M692 405 L738 405" fill="none" stroke="#20252B" stroke-width="2.4" marker-end="url(#arrow)"/>
-<path d="M738 405 L752 405" fill="none" stroke="#20252B" stroke-width="2.4" marker-end="url(#arrow)"/>
-<rect x="960" y="116" width="550" height="634" fill="none" stroke="#343B43" stroke-width="1.8" stroke-dasharray="7 5"/>
-<text x="1235" y="148" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="bold" text-anchor="middle" fill="#20252B">MATLAB digital twin</text>
-<text x="1235" y="177" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#20252B">Offline learning workflow</text>
-<rect x="980" y="190" width="244" height="60" fill="#B5E7B8" stroke="#737B83" stroke-width="1.5"/>
-<text x="1102.0" y="215.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Synthetic sensors</text>
-<text x="1102.0" y="238.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Gesture demos</text>
-<rect x="1246" y="190" width="244" height="60" fill="#B5E7B8" stroke="#737B83" stroke-width="1.5"/>
-<text x="1368.0" y="215.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Dataset builder</text>
-<text x="1368.0" y="238.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Replay verification</text>
-<path d="M1224 220 L1246 220" fill="none" stroke="#20252B" stroke-width="2.4" marker-end="url(#arrow)"/>
-<text x="1235" y="285" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#20252B">Live telemetry workflow</text>
-<rect x="980" y="302" width="510" height="58" fill="#ADC9F4" stroke="#737B83" stroke-width="1.5"/>
-<text x="1235.0" y="326.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">MQTT client · route fallback</text>
-<text x="1235.0" y="349.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">esp32_mqtt_live / live processing</text>
-<path d="M900 405 H938 V331 H980" fill="none" stroke="#20252B" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="980" y="386" width="510" height="58" fill="#ADC9F4" stroke="#737B83" stroke-width="1.5"/>
-<text x="1235.0" y="422.1" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">Validate 11-field CSV packet</text>
-<path d="M1235 360 L1235 386" fill="none" stroke="#20252B" stroke-width="2.4" marker-end="url(#arrow)"/>
-<rect x="980" y="469" width="244" height="70" fill="#ADC9F4" stroke="#737B83" stroke-width="1.5"/>
-<text x="1102.0" y="499.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Flex calibration</text>
-<text x="1102.0" y="522.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">EMA filtering</text>
-<rect x="1246" y="469" width="244" height="70" fill="#ADC9F4" stroke="#737B83" stroke-width="1.5"/>
-<text x="1368.0" y="499.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">IMU orientation</text>
-<text x="1368.0" y="522.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">Complementary filter</text>
-<path d="M1102 444 V469" fill="none" stroke="#20252B" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M1368 444 V469" fill="none" stroke="#20252B" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="980" y="570" width="244" height="72" fill="#B5E7B8" stroke="#737B83" stroke-width="1.5"/>
-<text x="1102.0" y="601.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">15-DoF hand model</text>
-<text x="1102.0" y="624.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">createHandModel</text>
-<rect x="1246" y="570" width="244" height="72" fill="#B5E7B8" stroke="#737B83" stroke-width="1.5"/>
-<text x="1368.0" y="601.0" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">3D rendering</text>
-<text x="1368.0" y="624.6" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#20252B">drawHand</text>
-<path d="M1102 539 L1102 570" fill="none" stroke="#20252B" stroke-width="2.4" marker-end="url(#arrow)"/>
-<path d="M1368 539 V555 H1102 V570" fill="none" stroke="#20252B" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M1224 606 L1246 606" fill="none" stroke="#20252B" stroke-width="2.4" marker-end="url(#arrow)"/>
-<rect x="960" y="671" width="550" height="79" fill="#ADC9F4" stroke="#737B83" stroke-width="1.5"/>
-<text x="1235.0" y="705.2" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">MATLAB runtime</text>
-<text x="1235.0" y="730.0" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252B">Robotics System Toolbox for hand model</text>
-<text x="28" y="793" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="bold" text-anchor="start" fill="#20252B">Legend</text>
-<rect x="28" y="808" width="29" height="21" fill="#F9E8A5" stroke="#737B83" stroke-width="1"/>
-<text x="68" y="826" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="start" fill="#20252B">Hardware</text>
-<rect x="255" y="808" width="29" height="21" fill="#F8D0D2" stroke="#737B83" stroke-width="1"/>
-<text x="295" y="826" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="start" fill="#20252B">Drivers</text>
-<rect x="482" y="808" width="29" height="21" fill="#ADC9F4" stroke="#737B83" stroke-width="1"/>
-<text x="522" y="826" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="start" fill="#20252B">System</text>
-<rect x="709" y="808" width="29" height="21" fill="#B5E7B8" stroke="#737B83" stroke-width="1"/>
-<text x="749" y="826" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="start" fill="#20252B">User apps</text>
-<text x="1510" y="826" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="end" fill="#20252B">Sensor data → MQTT → processing → visualization</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1120" viewBox="0 0 1540 1120">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#202832"/></marker></defs>
+<rect width="1540" height="1120" fill="white"/>
+<text x="28" y="45" font-family="Georgia, Times New Roman, serif" font-size="34" font-weight="bold" text-anchor="start" fill="#202832">Real-Time Human Hand Digital Twin</text>
+<text x="28" y="78" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="start" fill="#52606D">System architecture  /  acquisition, transport, processing and learning</text>
+<text x="1512" y="49" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="end" fill="#52606D">Architecture · Detailed</text>
+<rect x="28" y="120" width="240" height="884" fill="white" stroke="#202832" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="148.0" y="153" font-family="Georgia, Times New Roman, serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#202832">Glove</text>
+<text x="148.0" y="179" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="normal" text-anchor="middle" fill="#52606D">Physical inputs</text>
+<text x="42" y="215" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">Hardware</text>
+<path d="M42 222 H254" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="42" y="235" width="212" height="82" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="148.0" y="261.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">Flex sensors 1 / 2</text>
+<text x="148.0" y="282.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">GPIO 34 / 35</text>
+<text x="148.0" y="303.2" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">12-bit ADC</text>
+<rect x="42" y="332" width="212" height="82" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="148.0" y="358.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">Flex sensors 3 / 4</text>
+<text x="148.0" y="379.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">GPIO 32 / 33</text>
+<text x="148.0" y="400.2" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">12-bit ADC</text>
+<rect x="42" y="429" width="212" height="90" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="148.0" y="461.0" font-family="Georgia, Times New Roman, serif" font-size="15.6" font-weight="normal" text-anchor="middle" fill="#202832">MPU6050</text>
+<text x="148.0" y="479.3" font-family="Georgia, Times New Roman, serif" font-size="15.6" font-weight="normal" text-anchor="middle" fill="#202832">3-axis accel + gyro</text>
+<text x="148.0" y="497.6" font-family="Georgia, Times New Roman, serif" font-size="15.6" font-weight="normal" text-anchor="middle" fill="#202832">I²C · SDA 25 / SCL 26</text>
+<text x="42" y="569" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">Signal units</text>
+<path d="M42 576 H254" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="42" y="588" width="212" height="66" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="148.0" y="616.6" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">Flex ADC counts</text>
+<text x="148.0" y="637.6" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">4 channels</text>
+<rect x="42" y="669" width="212" height="75" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="148.0" y="702.3" font-family="Georgia, Times New Roman, serif" font-size="17.3" font-weight="normal" text-anchor="middle" fill="#202832">Acceleration · m/s²</text>
+<text x="148.0" y="722.5" font-family="Georgia, Times New Roman, serif" font-size="17.3" font-weight="normal" text-anchor="middle" fill="#202832">Gyroscope · rad/s</text>
+<rect x="42" y="909" width="212" height="78" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="148.0" y="943.3" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">Wearable glove</text>
+<text x="148.0" y="965.6" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">Sensor assembly</text>
+<rect x="310" y="120" width="385" height="884" fill="white" stroke="#202832" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="502.5" y="153" font-family="Georgia, Times New Roman, serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#202832">ESP32 firmware</text>
+<text x="502.5" y="179" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="normal" text-anchor="middle" fill="#52606D">MASTERCODE.ino</text>
+<text x="325" y="215" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">User application</text>
+<path d="M325 222 H680" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="325" y="233" width="168" height="69" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="409.0" y="262.8" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">Sensor read</text>
+<text x="409.0" y="285.1" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">4 flex + IMU</text>
+<rect x="510" y="233" width="170" height="69" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="595.0" y="262.8" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">CSV formatter</text>
+<text x="595.0" y="285.1" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">11 fields</text>
+<path d="M493 267 H510" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="510" y="321" width="170" height="59" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="595.0" y="346.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">Publish packet</text>
+<text x="595.0" y="367.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">MQTT topic</text>
+<path d="M595 302 V321" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="325" y="420" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">System services</text>
+<path d="M325 427 H680" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="325" y="438" width="168" height="78" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="409.0" y="465.4" font-family="Georgia, Times New Roman, serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#202832">20 ms target</text>
+<text x="409.0" y="481.8" font-family="Georgia, Times New Roman, serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#202832">50 Hz schedule</text>
+<text x="409.0" y="498.1" font-family="Georgia, Times New Roman, serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#202832">Drift compensation</text>
+<rect x="510" y="438" width="170" height="78" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="595.0" y="463.0" font-family="Georgia, Times New Roman, serif" font-size="16.9" font-weight="normal" text-anchor="middle" fill="#202832">Wi-Fi reconnect</text>
+<text x="595.0" y="482.7" font-family="Georgia, Times New Roman, serif" font-size="16.9" font-weight="normal" text-anchor="middle" fill="#202832">PubSubClient</text>
+<text x="595.0" y="502.5" font-family="Georgia, Times New Roman, serif" font-size="16.9" font-weight="normal" text-anchor="middle" fill="#202832">MQTT retry</text>
+<text x="325" y="557" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">Drivers</text>
+<path d="M325 564 H680" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="325" y="575" width="168" height="76" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="409.0" y="608.3" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">analogRead()</text>
+<text x="409.0" y="630.6" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">12-bit ADC</text>
+<rect x="510" y="575" width="170" height="76" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="595.0" y="609.1" font-family="Georgia, Times New Roman, serif" font-size="15.8" font-weight="normal" text-anchor="middle" fill="#202832">Wire / I²C</text>
+<text x="595.0" y="627.7" font-family="Georgia, Times New Roman, serif" font-size="15.8" font-weight="normal" text-anchor="middle" fill="#202832">Adafruit MPU6050</text>
+<rect x="325" y="670" width="355" height="61" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="502.5" y="706.7" font-family="Georgia, Times New Roman, serif" font-size="18.2" font-weight="normal" text-anchor="middle" fill="#202832">Serial diagnostics · 115200 baud</text>
+<text x="325" y="775" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">Packet format</text>
+<path d="M325 782 H680" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="325" y="794" width="355" height="87" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="502.5" y="833.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">millis, f1, f2, f3, f4,</text>
+<text x="502.5" y="854.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">ax, ay, az, gx, gy, gz</text>
+<rect x="310" y="909" width="385" height="78" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="502.5" y="942.9" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#202832">ESP32</text>
+<text x="502.5" y="967.4" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#202832">ADC · I²C · Wi-Fi</text>
+<path d="M325 612 H300 V267 H325" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M680 612 H687 V309 H409 V302" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M325 477 H316 V267 H325" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="737" y="120" width="170" height="884" fill="white" stroke="#202832" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="822.0" y="153" font-family="Georgia, Times New Roman, serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#202832">MQTT</text>
+<text x="822.0" y="179" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="normal" text-anchor="middle" fill="#52606D">Transport</text>
+<text x="751" y="215" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">Broker</text>
+<path d="M751 222 H893" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="751" y="235" width="142" height="77" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="822.0" y="269.7" font-family="Georgia, Times New Roman, serif" font-size="15.7" font-weight="normal" text-anchor="middle" fill="#202832">MQTT</text>
+<text x="822.0" y="288.0" font-family="Georgia, Times New Roman, serif" font-size="15.7" font-weight="normal" text-anchor="middle" fill="#202832">publish / sub</text>
+<rect x="751" y="334" width="142" height="70" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="822.0" y="364.3" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">EMQX</text>
+<text x="822.0" y="386.6" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">routes</text>
+<rect x="751" y="424" width="142" height="61" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="822.0" y="450.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">TCP</text>
+<text x="822.0" y="471.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">1883</text>
+<rect x="751" y="500" width="142" height="61" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="822.0" y="526.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">WS</text>
+<text x="822.0" y="547.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">8083</text>
+<rect x="751" y="576" width="142" height="61" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="822.0" y="602.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">WSS</text>
+<text x="822.0" y="623.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">8084</text>
+<text x="822" y="688" font-family="Georgia, Times New Roman, serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#52606D">MATLAB route</text>
+<text x="822" y="712" font-family="Georgia, Times New Roman, serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#52606D">fallback</text>
+<rect x="751" y="754" width="142" height="90" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="822.0" y="784.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">Sensor</text>
+<text x="822.0" y="805.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">topic</text>
+<text x="822.0" y="826.2" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">CSV stream</text>
+<path d="M680 350 H721 V273 H751" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="949" y="120" width="563" height="884" fill="white" stroke="#202832" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="1230.5" y="153" font-family="Georgia, Times New Roman, serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#202832">MATLAB digital twin</text>
+<text x="1230.5" y="179" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="normal" text-anchor="middle" fill="#52606D">Host processing and visualization</text>
+<text x="965" y="215" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">Live communication</text>
+<path d="M965 222 H1496" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="965" y="233" width="531" height="67" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="1230.5" y="261.8" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">MQTT client · WS / WSS / TCP fallback</text>
+<text x="1230.5" y="284.1" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">esp32_mqtt_live.m · validate 11-field CSV</text>
+<path d="M893 273 H965" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="965" y="337" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">Processing</text>
+<path d="M965 344 H1496" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="965" y="355" width="256" height="76" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="1093.0" y="377.2" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">processFlexData</text>
+<text x="1093.0" y="399.5" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">lowpassFilter · EMA</text>
+<text x="1093.0" y="421.7" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#202832">flexToAngle</text>
+<rect x="1240" y="355" width="256" height="76" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="1368.0" y="378.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">processIMUData</text>
+<text x="1368.0" y="399.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">estimateOrientation</text>
+<text x="1368.0" y="420.2" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">Complementary filter</text>
+<rect x="965" y="447" width="256" height="68" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="1093.0" y="477.6" font-family="Georgia, Times New Roman, serif" font-size="14.0" font-weight="normal" text-anchor="middle" fill="#202832">calibrateFlex</text>
+<text x="1093.0" y="494.0" font-family="Georgia, Times New Roman, serif" font-size="14.0" font-weight="normal" text-anchor="middle" fill="#202832">4 angle limits · 90/40/40/60°</text>
+<rect x="1240" y="447" width="256" height="68" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="1368.0" y="477.6" font-family="Georgia, Times New Roman, serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#202832">α = 0.96 · gyro bias</text>
+<text x="1368.0" y="493.9" font-family="Georgia, Times New Roman, serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#202832">Roll / pitch · yaw integration</text>
+<path d="M1093 300 V355" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M1368 300 V355" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="965" y="556" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">Hand model and visualization</text>
+<path d="M965 563 H1496" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="965" y="574" width="256" height="77" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="1093.0" y="608.7" font-family="Georgia, Times New Roman, serif" font-size="15.7" font-weight="normal" text-anchor="middle" fill="#202832">createHandModel</text>
+<text x="1093.0" y="627.0" font-family="Georgia, Times New Roman, serif" font-size="15.7" font-weight="normal" text-anchor="middle" fill="#202832">15 DoF · 4 fingers + wrist</text>
+<rect x="1240" y="574" width="256" height="77" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="1368.0" y="597.6" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">setFingerAngles</text>
+<text x="1368.0" y="618.6" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">updateHandOrientation</text>
+<text x="1368.0" y="639.7" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">drawHand</text>
+<path d="M1093 515 V530 H1230 V568 H1093 V574" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M1368 515 V574" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M1221 612 H1240" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="965" y="690" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="bold" text-anchor="start" fill="#52606D">Offline learning</text>
+<path d="M965 697 H1496" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="965" y="708" width="256" height="72" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="1093.0" y="739.6" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">generateFlexData</text>
+<text x="1093.0" y="760.6" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">generateIMUData</text>
+<rect x="1240" y="708" width="256" height="72" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="1368.0" y="739.6" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">simulateDemonstration</text>
+<text x="1368.0" y="760.6" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">8 gesture classes</text>
+<path d="M1221 744 H1240" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="965" y="803" width="256" height="77" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="1093.0" y="826.6" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">buildLearningDataset</text>
+<text x="1093.0" y="847.6" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">5 Hz LPF · Z-score</text>
+<text x="1093.0" y="868.7" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">80 / 20 split</text>
+<rect x="1240" y="803" width="256" height="77" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="1368.0" y="837.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">verifyRobotLearning</text>
+<text x="1368.0" y="858.1" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="normal" text-anchor="middle" fill="#202832">3D replay</text>
+<path d="M1368 780 V791 H1093 V803" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M1221 841 H1240" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="949" y="909" width="563" height="78" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="1230.5" y="943.1" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#202832">MATLAB runtime</text>
+<text x="1230.5" y="966.5" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#202832">Robotics System Toolbox for hand model</text>
+<text x="28" y="1052" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="bold" text-anchor="start" fill="#202832">Legend</text>
+<rect x="28" y="1068" width="29" height="20" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="67" y="1085" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="start" fill="#202832">Hardware</text>
+<rect x="238" y="1068" width="29" height="20" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="277" y="1085" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="start" fill="#202832">Drivers</text>
+<rect x="420" y="1068" width="29" height="20" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="459" y="1085" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="start" fill="#202832">System</text>
+<rect x="610" y="1068" width="29" height="20" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="649" y="1085" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="normal" text-anchor="start" fill="#202832">User apps</text>
+<text x="1512" y="1085" font-family="Georgia, Times New Roman, serif" font-size="19" font-weight="normal" text-anchor="end" fill="#52606D">Sensor data → MQTT → processing → visualization</text>
 </svg>
